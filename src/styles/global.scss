@@ -1,0 +1,89 @@
+:root {
+  --times-family: 'PiDeFast Times New Roman';
+}
+
+@font-face {
+  font-family: 'PiDeFast Times New Roman';
+  src: url('/fonts/TimesNewRoman/Times%20New%20Roman.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'PiDeFast Times New Roman';
+  src: url('/fonts/TimesNewRoman/Times%20New%20Roman%20Bold.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: 'PiDeFast Times New Roman';
+  src: url('/fonts/TimesNewRoman/Times%20New%20Roman%20Italic.ttf') format('truetype');
+  font-style: italic;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'PiDeFast Times New Roman';
+  src: url('/fonts/TimesNewRoman/Times%20New%20Roman%20Bold%20Italic.ttf') format('truetype');
+  font-style: italic;
+  font-weight: 700;
+}
+
+:root {
+  --bg: #f3f4f6;
+  --panel: #fbfaf8;
+  --workspace-bg: #e7edf1;
+  --control-bg: #fff;
+  --empty-bg: rgba(255, 255, 255, 0.55);
+  --text: #374151;
+  --text-muted: #697386;
+  --text-h: #111827;
+  --border: #d6d9df;
+  --border-strong: #b9c0ca;
+  --page-shadow:
+    0 18px 48px rgba(15, 23, 42, 0.18),
+    0 2px 8px rgba(15, 23, 42, 0.12);
+  --sans: Inter, ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif;
+  --serif: var(--times-family), 'Times New Roman', Times, serif;
+
+  font: 15px/1.45 var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 2px solid #1f7a5c;
+  outline-offset: 2px;
+}
+
+#root {
+  min-height: 100svh;
+}

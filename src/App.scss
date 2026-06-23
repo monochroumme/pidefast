@@ -1,0 +1,9 @@
+.app-shell {
+  display: grid;
+  grid-template-columns: minmax(280px, 340px) minmax(0, 1fr);
+  min-height: 100svh;
+
+  @media (max-width: 900px) {
+    grid-template-columns: 1fr;
+  }
+}

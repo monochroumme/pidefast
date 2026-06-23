@@ -1,0 +1,84 @@
+.workspace {
+  min-width: 0;
+  background: #eef2f6;
+
+  &__header {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px 24px;
+    border-bottom: 1px solid #d9d9d9;
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(10px);
+
+    h2.ant-typography {
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.25;
+    }
+
+    @media (max-width: 900px) {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+  }
+}
+
+.pager {
+  white-space: nowrap;
+
+  button {
+    width: 36px;
+    padding: 0;
+  }
+}
+
+.document-strip {
+  display: flex;
+  justify-content: center;
+  min-height: 640px;
+  padding: 28px;
+  overflow: auto;
+
+  @media (max-width: 900px) {
+    justify-content: flex-start;
+    padding: 18px;
+  }
+}
+
+.page-stage {
+  position: relative;
+  align-self: flex-start;
+  background: #fff;
+  box-shadow: var(--page-shadow);
+  cursor: crosshair;
+
+  &.is-move-mode {
+    cursor: default;
+
+    .react-pdf__Page__textContent,
+    .react-pdf__Page__annotations {
+      pointer-events: none;
+      user-select: none;
+    }
+  }
+}
+
+.react-pdf__Document,
+.react-pdf__Page,
+.react-pdf__Page__canvas {
+  display: block;
+}
+
+.empty-state {
+  display: grid;
+  place-items: center;
+  width: min(100%, 640px);
+  min-height: 420px;
+  border: 1px dashed #bfbfbf;
+  background: rgba(255, 255, 255, 0.7);
+}

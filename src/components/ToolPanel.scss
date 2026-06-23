@@ -1,0 +1,77 @@
+.tool-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 100svh;
+  padding: 18px;
+  border-right: 1px solid #d9d9d9;
+  background: #f7f8fa;
+
+  .ant-card-head {
+    min-height: 38px;
+  }
+
+  .ant-card-body {
+    padding: 12px;
+  }
+
+  @media (max-width: 900px) {
+    min-height: auto;
+    border-right: 0;
+    border-bottom: 1px solid #d9d9d9;
+  }
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 2px 8px;
+
+  &__logo {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+  }
+
+  .ant-typography {
+    margin: 0;
+  }
+
+  h1.ant-typography {
+    font-size: 25px;
+    line-height: 1.05;
+  }
+}
+
+.document-name {
+  display: block;
+  margin-top: -6px;
+}
+
+.panel-stack {
+  width: 100%;
+}
+
+.tool-panel .ant-tabs-nav {
+  margin-bottom: 10px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.input-suffix {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 11px;
+  border: 1px solid #d9d9d9;
+  border-left: 0;
+  border-radius: 0 6px 6px 0;
+  color: rgba(0, 0, 0, 0.65);
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.compact-divider {
+  margin: 4px 0;
+}
